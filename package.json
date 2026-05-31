@@ -1,0 +1,29 @@
+{
+  "name": "id.umsu.fiktiroom",
+  "displayName": "FIKTI Room",
+  "version": "1.0.0",
+  "description": "Aplikasi monitoring status ruangan FIKTI UMSU",
+  "main": "index.js",
+  "scripts": {
+    "serve": "cordova serve",
+    "build:android": "cordova build android",
+    "build:android:release": "cordova build android --release"
+  },
+  "keywords": [
+    "cordova",
+    "fikti",
+    "lms"
+  ],
+  "author": "FIKTI UMSU",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cordova-android": "^15.0.0",
+    "cordova-browser": "^7.0.0"
+  },
+  "cordova": {
+    "platforms": [
+      "browser",
+      "android"
+    ]
+  }
+}
